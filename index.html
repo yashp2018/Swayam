@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SwayamNashik - Transform through ancient Indian wisdom. Spiritual retreat programs, meditation, yoga, and personal growth.">
+    <meta name="keywords" content="spiritual retreat, meditation, yoga, ancient wisdom, personal growth, India">
+    <meta name="author" content="SwayamNashik">
+    
+    <!-- OG Tags for social sharing -->
+    <meta property="og:title" content="SwayamNashik - Spiritual Wisdom Platform">
+    <meta property="og:description" content="Experience transformative spiritual retreat programs and ancient Indian wisdom.">
+    <meta property="og:image" content="/images/og-image.jpg">
+    <meta property="og:url" content="https://swayamnashik.com">
+    
+    <!-- Structured Data (Schema.org) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "SwayamNashik",
+        "description": "Spiritual wisdom platform and retreat center",
+        "url": "https://swayamnashik.com",
+        "logo": "/images/logo.png",
+        "sameAs": ["https://facebook.com/swayamnashik", "https://instagram.com/swayamnashik"]
+    }
+    </script>
+    
+    <title>SwayamNashik - Transform Through Spiritual Wisdom</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Update CSS link to point to the correct premium.css file -->
+    <link rel="stylesheet" href="css/premium.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="navbar-container">
+            <div class="logo-section">
+                <h1 class="logo">SwayamNashik</h1>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#programs">Programs</a></li>
+                <li><a href="#testimonials">Stories</a></li>
+                <li><a href="#retreat">Retreat</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Slider -->
+    <section class="hero" id="home" role="region" aria-label="Hero section">
+        <div class="hero-slider">
+            <div class="slide active" style="background-image: url('/placeholder.svg?height=600&width=1200')">
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <h2>Discover Your Inner Wisdom</h2>
+                    <p>Transform through ancient practices and modern guidance</p>
+                    <a href="#programs" class="btn btn-primary">Explore Programs</a>
+                </div>
+            </div>
+            <div class="slide" style="background-image: url('/placeholder.svg?height=600&width=1200')">
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <h2>Find Your Peace</h2>
+                    <p>Serene meditations in harmony with nature</p>
+                    <a href="#programs" class="btn btn-primary">Learn More</a>
+                </div>
+            </div>
+            <div class="slide" style="background-image: url('/placeholder.svg?height=600&width=1200')">
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <h2>Join Our Community</h2>
+                    <p>Connect with seekers on the same journey</p>
+                    <a href="#retreat" class="btn btn-primary">Join Us</a>
+                </div>
+            </div>
+
+            <!-- Slider Controls -->
+            <button class="slider-btn prev" id="sliderPrev" aria-label="Previous slide">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="slider-btn next" id="sliderNext" aria-label="Next slide">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+
+            <!-- Progress Indicator -->
+            <div class="slider-progress" role="progressbar" aria-valuenow="1" aria-valuemin="1" aria-valuemax="3">
+                <div class="progress-bar"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>What is SwayamNashik?</h2>
+                <p class="subtitle">A sacred space where ancient Indian wisdom meets modern seekers</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>SwayamNashik is a transformative platform dedicated to spiritual growth and self-discovery. We bridge ancient Indian wisdom with contemporary practices, offering authentic experiences in meditation, yoga, and personal development.</p>
+                    <p>Our mission is to help seekers reconnect with timeless teachings and discover their inner potential through guided programs and community support.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">5000+</div>
+                        <div class="stat-label">Active Seekers</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">Programs</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">10+</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Programs (Horizontal Scroller) -->
+    <section class="section programs" id="programs">
+        <div class="container">
+            <div class="section-header">
+                <h2>Transformation Programs</h2>
+                <p class="subtitle">Choose your path to spiritual growth</p>
+            </div>
+            <div class="programs-scroller" role="region" aria-label="Programs carousel">
+                <div class="program-card">
+                    <div class="card-image">
+                        <img src="/placeholder.svg?height=250&width=300" alt="Foundation Program" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h3>Foundation Program</h3>
+                        <p class="program-duration">7 Days</p>
+                        <ul class="program-highlights">
+                            <li>✓ Daily Meditation</li>
+                            <li>✓ Gentle Yoga</li>
+                            <li>✓ Wisdom Teachings</li>
+                            <li>✓ Community Meals</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="openModal('program1')">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="program-card">
+                    <div class="card-image">
+                        <img src="/placeholder.svg?height=250&width=300" alt="Deep Dive Program" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h3>Deep Dive Program</h3>
+                        <p class="program-duration">14 Days</p>
+                        <ul class="program-highlights">
+                            <li>✓ Advanced Practices</li>
+                            <li>✓ Personal Mentoring</li>
+                            <li>✓ Sacred Rituals</li>
+                            <li>✓ Organic Meals</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="openModal('program2')">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="program-card">
+                    <div class="card-image">
+                        <img src="/placeholder.svg?height=250&width=300" alt="Teacher Training" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h3>Teacher Training</h3>
+                        <p class="program-duration">30 Days</p>
+                        <ul class="program-highlights">
+                            <li>✓ Certification</li>
+                            <li>✓ Mentorship</li>
+                            <li>✓ Ancient Texts</li>
+                            <li>✓ Full Support</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="openModal('program3')">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials / Community Stories -->
+    <section class="section testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Transformations & Stories</h2>
+                <p class="subtitle">Real seekers sharing their journeys</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"This retreat changed my entire perspective on life. I found peace I never knew existed."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">🧘</div>
+                        <div>
+                            <div class="author-name">Priya Sharma</div>
+                            <div class="author-role">Meditation Practitioner</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"The teachers here aren't just knowledgeable—they embody the wisdom they share. Truly transformative."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">🙏</div>
+                        <div>
+                            <div class="author-name">Rajesh Kumar</div>
+                            <div class="author-role">Yoga Enthusiast</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"I came here searching and left as a seeker. The community support is incredible."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">✨</div>
+                        <div>
+                            <div class="author-name">Anjali Patel</div>
+                            <div class="author-role">Teacher Trainee</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Retreat Section -->
+    <section class="section retreat" id="retreat">
+        <div class="container">
+            <div class="retreat-content">
+                <div class="retreat-text">
+                    <h2>Yana Farm Retreat</h2>
+                    <h3 class="retreat-subtitle">Experience Authentic Spiritual Living</h3>
+                    <p>Our tranquil farm retreat nestled in nature provides the perfect sanctuary for transformation. Surrounded by organic gardens and peaceful landscapes, you'll reconnect with yourself and nature.</p>
+                    <div class="retreat-features">
+                        <div class="feature">
+                            <i class="fas fa-leaf"></i>
+                            <span>Organic Living & Farm-to-Table Meals</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-heart"></i>
+                            <span>Contribution-Based Model</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-mountain"></i>
+                            <span>Nature Immersion</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-users"></i>
+                            <span>Community Living</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-secondary">Reserve Your Spot</a>
+                </div>
+                <div class="retreat-image">
+                    <img src="/placeholder.svg?height=400&width=500" alt="Yana Farm Retreat" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Modal -->
+    <div class="modal" id="newsletterModal" role="dialog" aria-labelledby="modalTitle" aria-hidden="true">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('newsletterModal')" aria-label="Close modal">&times;</button>
+            <h2 id="modalTitle">Join Our Community</h2>
+            <p class="modal-subtitle">Get exclusive updates on programs and wisdom teachings</p>
+            <form class="newsletter-form" onsubmit="handleNewsletterSubmit(event)">
+                <input type="email" placeholder="Enter your email" required aria-label="Email address">
+                <button type="submit" class="btn btn-primary btn-full">Subscribe</button>
+            </form>
+            <p class="modal-note">We respect your privacy. Unsubscribe anytime.</p>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get in Touch</h2>
+                <p class="subtitle">Ready to begin your transformation?</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-form">
+                    <form onsubmit="handleContactForm(event)">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required aria-label="Full name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required aria-label="Email address">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" name="phone" aria-label="Phone number">
+                        </div>
+                        <div class="form-group">
+                            <label for="program">Select Program</label>
+                            <select id="program" name="program" required aria-label="Program selection">
+                                <option value="">Choose a program...</option>
+                                <option value="foundation">Foundation Program</option>
+                                <option value="deep-dive">Deep Dive Program</option>
+                                <option value="training">Teacher Training</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4" aria-label="Your message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                    </form>
+                    <div id="formMessage" class="form-message" role="status" aria-live="polite"></div>
+                </div>
+
+                <div class="contact-info">
+                    <div class="info-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Location</h3>
+                        <p>Yana Farm Retreat<br>Maharashtra, India</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Email</h3>
+                        <p><a href="mailto:contact@swayamnashik.com">contact@swayamnashik.com</a></p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-phone"></i>
+                        <h3>Phone</h3>
+                        <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SwayamNashik</h3>
+                    <p>A sacred platform for spiritual wisdom and transformation. Bridging ancient knowledge with modern seekers.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#programs">Programs</a></li>
+                        <li><a href="#retreat">Retreat</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube" title="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="Twitter" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 SwayamNashik. All rights reserved. | Dedicated to spiritual growth and transformation.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
